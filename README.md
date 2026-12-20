@@ -1,23 +1,64 @@
-# Hassan Metwally
+# Hi, I'm Hassan Metwally 👋
 
-**Flutter Developer · Cairo, Egypt**<br>
-[LinkedIn](https://linkedin.com/in/hasmetwally) · [Email](mailto:has.metwally@gmail.com)
+**Flutter Developer · Cairo, Egypt**  
+[LinkedIn](https://linkedin.com/in/hasmetwally) · [Email](mailto:has.metwally@gmail.com) · [Published apps](#published-apps)
 
-I build iOS and Android apps with Flutter and Dart. In 3+ years, I've shipped 20+ apps for businesses and consumers. I often work on both sides of a marketplace, from the app a customer uses to order a meal to the one a kitchen uses to manage orders.
+## 🚀 About me
 
-## Selected apps
+I've spent **3+ years** building and shipping **20+ iOS and Android apps** with Flutter and Dart. I enjoy working on both sides of a marketplace, from the customer placing a meal order to the kitchen managing incoming requests.
 
-| App | What you can do | Download |
-| --- | --- | --- |
-| **Naqla** | Set pickup and drop-off points, follow the delivery live and message the courier. | [Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.naqla) · [App Store](https://apps.apple.com/us/app/naqla-%D9%86%D9%82%D9%84%D8%A9/id6756316634) |
-| **Hemat Taweq** | Job seekers explore vacancies and apply, while recruiters manage openings and review candidates. | [Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.hematTaweq&hl=en) · [App Store](https://apps.apple.com/gd/app/hemat-taweq/id6743702028) |
-| **Thoud** | Browse camel listings and auctions, find supplies and arrange transport. | [Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.thoud) · [App Store](https://apps.apple.com/us/app/thoud-%D8%B0%D9%88%D8%AF/id6752337200) |
-| **The Right Meal** | Explore healthy meal plans for personal nutrition goals, from weight loss to muscle gain. | [Google Play](https://play.google.com/store/apps/details?id=com.tecmeal.theRightMeal&hl=en) · [App Store](https://apps.apple.com/us/app/the-right-meal/id6802546632) |
+## 🏆 Career highlights
 
-## What I work on
+- **Moltaqa** — Delivered **15+ Flutter apps** with features including live chat, push notifications and offline caching.
+- **Tec Meal** — Designed a modular SaaS architecture so teams can develop features independently.
+- **[Soldiers](https://github.com/hassanMetwally/Soldiers)** — Built a Flutter desktop app that schedules monthly leave for **1,000+ people**.
 
-At **Moltaqa**, I've delivered 15+ Flutter apps with features like live chat and offline caching. At **Tec Meal**, I work part-time on a SaaS platform, splitting features into modules that teams can update independently.
+## 🛠️ Tools & skills
 
-- **State management** — BLoC, Cubit, Provider
-- **Data and integrations** — REST APIs, Firebase, local caching
-- **Architecture and testing** — Clean Architecture, MVVM, test-driven development
+- 📱 **Mobile** — Flutter, Dart, animations, localization, maps and payments
+- 🔄 **State management** — BLoC, Cubit, Provider
+- 🏗️ **Architecture & testing** — Clean Architecture, SOLID, MVVM, TDD
+- ⚡ **Real-time features** — Firebase, Pusher, WebSockets
+- 🗄️ **Backend & storage** — Node.js, REST APIs, MongoDB, SQLite
+
+---
+
+<a name="published-apps"></a>
+## 📲 Published apps
+
+### 📦 Naqla
+
+Customers choose pickup and drop-off points, track their courier in real time and chat about the delivery.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.naqla) · [App Store](https://apps.apple.com/us/app/naqla-%D9%86%D9%82%D9%84%D8%A9/id6756316634)
+
+### 💼 Hemat Taweq
+
+Job seekers browse openings and apply from their phones. Recruiters manage listings and review applications.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.hematTaweq&hl=en) · [App Store](https://apps.apple.com/gd/app/hemat-taweq/id6743702028)
+
+### 🐪 Thoud
+
+Camel owners and buyers can browse auctions, shop for supplies and arrange transport in one place.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.moltaqa.thoud) · [App Store](https://apps.apple.com/us/app/thoud-%D8%B0%D9%88%D8%AF/id6752337200)
+
+### 🥗 The Right Meal
+
+Customers compare meal plans for goals like weight loss or muscle gain.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.tecmeal.theRightMeal&hl=en) · [App Store](https://apps.apple.com/us/app/the-right-meal/id6802546632)
+
+---
+
+## 🎓 Certifications
+
+- **The Complete Node.js Course** — RESTful web services with Express and MongoDB
+- **Database Fundamentals**
+- **Python Programming Basics**
+- **Introduction to Deep Learning** and **Applied Deep Learning**
+
+## 📫 Let's connect
+
+Interested in building a Flutter app together? [Message me on LinkedIn](https://linkedin.com/in/hasmetwally) or email [has.metwally@gmail.com](mailto:has.metwally@gmail.com).
