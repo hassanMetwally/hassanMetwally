@@ -182,6 +182,14 @@ A desktop tool for planning monthly duty schedules for more than 1,000 personnel
 - **Python Programming Basics**
 - **Introduction to Deep Learning** and **Applied Deep Learning**
 
-## 📫 Let's connect
+---
 
-Interested in building a Flutter app together? [Message me on LinkedIn](https://linkedin.com/in/hasmetwally) or email [has.metwally@gmail.com](mailto:has.metwally@gmail.com).
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/hasmetwally/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:has.metwally@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201025529796)
+
+---
+
+⭐ **Let's build something amazing together!**
